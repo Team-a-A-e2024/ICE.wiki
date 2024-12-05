@@ -1,6 +1,10 @@
 # Branches
-- Branch names must be separated by `-` dashes (Example: `Create-the-ApiService-#16-Thomas`)
-- Branch names must end with branch owners name (Example: `Create-the-ApiService-#16-Thomas`)
+- Branch names must be separated by `-` dashes 
+- Branch names must start with task title and task number
+- Branch names must end with branch owners name
+
+### Examples
+- `Create-the-ApiService-#16-Thomas`
 
 # Databases
 ##  Tables
