@@ -1,0 +1,33 @@
+#### Must have
+- [ ] Menu
+- [x] Oprette en bruger
+- [ ] Gemme en bruger i en database
+- [ ] Søge efter en fødevare og se detaljer
+	- [ ] Næringsindhold
+	- [ ] Ingredienser
+	- [ ] Additiver
+	- [ ] Processeret niveau
+	- [ ] Allergener
+- [ ] Gemme en fødevare
+- [ ] Gemme en liste af fødevarer (en ret)
+- [ ] Dele en ret op
+	- [ ] Gram
+	- [ ] Portioner
+- [ ] Beregne
+	- [ ] Kalorier på en ret
+	- [ ] Kalorier på en fødevare
+- [ ] Fordeling af næringsindhold (kulhydrater/protein/fedt etc.)
+	- [ ] I procent
+	- [ ] I gram
+
+#### Nice to have
+- [x] Scanne en stregkode
+- [ ] Brugergrænseflade (Swing/React)
+- [ ] Login side
+- [ ] Søge funktion
+- [ ] Liste af resultater
+- [ ] Detalje side fødevare
+- [ ] Egne retter
+- [ ] Profil side
+- [ ] Kalorie beregner
+- [ ] BMI beregner
