@@ -24,7 +24,7 @@
 - [x] Scanne en stregkode
 - [ ] Brugergrænseflade (Swing/React)
 - [ ] Login side
-- [ ] Søge funktion
+- [x] Søge funktion
 - [ ] Liste af resultater
 - [ ] Detalje side fødevare
 - [ ] Egne retter
