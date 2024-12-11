@@ -1,9 +1,9 @@
 #### Must have
 - [ ] Menu
 - [x] Oprette en bruger
-- [ ] Gemme en bruger i en database
-- [ ] Søge efter en fødevare og se detaljer
-	- [ ] Næringsindhold
+- [x] Gemme en bruger i en database
+- [x] Søge efter en fødevare og se detaljer
+	- [x] Næringsindhold
 	- [ ] Ingredienser
 	- [ ] Additiver
 	- [ ] Processeret niveau
@@ -23,9 +23,9 @@
 #### Nice to have
 - [x] Scanne en stregkode
 - [ ] Brugergrænseflade (Swing/React)
-- [ ] Login side
+- [x] Login side
 - [x] Søge funktion
-- [ ] Liste af resultater
+- [x] Liste af resultater
 - [ ] Detalje side fødevare
 - [ ] Egne retter
 - [ ] Profil side
