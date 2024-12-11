@@ -30,4 +30,4 @@
 - [ ] Egne retter
 - [ ] Profil side
 - [ ] Kalorie beregner
-- [ ] BMI beregner
+- [x] BMI beregner
