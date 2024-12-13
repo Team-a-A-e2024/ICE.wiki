@@ -8,8 +8,8 @@
 	- [ ] Additiver
 	- [ ] Processeret niveau
 	- [ ] Allergener
-- [ ] Gemme en fødevare
-- [ ] Gemme en liste af fødevarer (en ret)
+- [X] Gemme en fødevare
+- [X] Gemme en liste af fødevarer (en ret)
 - [ ] Dele en ret op
 	- [ ] Gram
 	- [ ] Portioner
