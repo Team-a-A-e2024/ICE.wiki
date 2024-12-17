@@ -4,10 +4,10 @@
 - [x] Gemme en bruger i en database
 - [x] Søge efter en fødevare og se detaljer
 	- [x] Næringsindhold
-	- [ ] Ingredienser
-	- [ ] Additiver
-	- [ ] Processeret niveau
-	- [ ] Allergener
+	- [x] Ingredienser
+	- [x] Additiver
+	- [x] Processeret niveau
+	- [x] Allergener
 - [X] Gemme en fødevare
 - [X] Gemme en liste af fødevarer (en ret)
 - [ ] Dele en ret op
