@@ -1,5 +1,5 @@
 #### Must have
-- [ ] Menu
+- [x] Menu
 - [x] Oprette en bruger
 - [x] Gemme en bruger i en database
 - [x] Søge efter en fødevare og se detaljer
@@ -15,14 +15,14 @@
 	- [ ] Portioner
 - [ ] Beregne
 	- [ ] Kalorier på en ret
-	- [ ] Kalorier på en fødevare
+	- [x] Kalorier på en fødevare
 - [ ] Fordeling af næringsindhold (kulhydrater/protein/fedt etc.)
 	- [ ] I procent
-	- [ ] I gram
+	- [x] I gram
 
 #### Nice to have
 - [x] Scanne en stregkode
-- [ ] Brugergrænseflade (Swing/React)
+- [x] Brugergrænseflade (Swing/React)
 - [x] Login side
 - [x] Søge funktion
 - [x] Liste af resultater
