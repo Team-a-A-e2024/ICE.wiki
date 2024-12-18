@@ -13,8 +13,8 @@
 - [ ] Dele en ret op
 	- [ ] Gram
 	- [ ] Portioner
-- [ ] Beregne
-	- [ ] Kalorier på en ret
+- [x] Beregne
+	- [x] Kalorier på en ret
 	- [x] Kalorier på en fødevare
 - [ ] Fordeling af næringsindhold (kulhydrater/protein/fedt etc.)
 	- [ ] I procent
